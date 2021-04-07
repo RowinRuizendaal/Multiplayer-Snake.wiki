@@ -1,4 +1,4 @@
  ### **Research** 
-* 📰 [Sticky keys](https://github.com/RowinRuizendaal/real-time-web-2021/wiki/sticky)
+* 📰 [Research day 1](https://github.com/RowinRuizendaal/real-time-web-2021/wiki/day1)
 
 
